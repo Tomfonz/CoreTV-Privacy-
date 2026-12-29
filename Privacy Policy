@@ -1,0 +1,26 @@
+CoreTV Privacy Policy
+
+Effective date: 29 December 2026
+
+CoreTV is an independent Apple TV application developed by Thomas Bill. This policy explains how CoreTV handles information when you use the app.
+
+Information stored on your device
+CoreTV stores your settings, channel preferences, favourites, reminders, viewing position, source details and programme guide cache locally on your Apple TV. Live TV pause buffers are stored temporarily. Recordings are stored using your compatible HDHomeRun recording storage rather than uploaded to CoreTV.
+
+Network access and third-party services
+CoreTV uses local network access to discover and communicate with HDHomeRun devices and other configured media sources. To retrieve programme listings and manage recordings, CoreTV sends your HDHomeRun device authentication token and applicable recording requests directly to SiliconDust's services.
+
+CoreTV retrieves programme guide information, channel logos and artwork from external providers. These providers may receive your IP address and ordinary connection details when your device requests content. If you configure IPTV playlists or programme guides, CoreTV connects directly to the addresses you supply. Those services are subject to their own privacy policies and may operate outside the United Kingdom.
+
+When you launch a supported broadcaster or streaming app, that app handles your account, playback and personal information under its own privacy policy. CoreTV does not collect your streaming service passwords.
+
+Analytics, advertising and support
+CoreTV does not operate a central user account or viewing history service, use advertising trackers, or sell personal information. During beta testing, Apple may provide the developer with TestFlight crash reports, diagnostics and feedback in accordance with Apple's privacy practices. Information you voluntarily provide when contacting CoreTV is used to respond to your enquiry and improve the app, based on our legitimate interest in providing support. It is kept only as long as reasonably necessary for those purposes or to meet legal obligations.
+
+Your privacy choices
+You can manage your preferences and configured sources in Settings. Deleting the app removes its local app data, subject to Apple TV and Keychain storage behaviour; it does not automatically delete recordings held on your HDHomeRun. You can manage those separately. Where applicable, you have rights to access, correct, delete, restrict or object to processing of your personal information. To exercise these rights, contact the developer. You may also complain to the UK Information Commissioner's Office at ico.org.uk.
+
+Contact
+For privacy questions or requests, email Majortea@gmail.com
+
+This policy may be updated as CoreTV develops.
